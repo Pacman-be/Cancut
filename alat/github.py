@@ -10,7 +10,7 @@ import bahan
 root = Path(__file__).resolve().parent.parent
 rahasia = root / "rahasia"
 # Satu-satunya akun GitHub yang boleh menerima CanCut.
-PEMILIK = "thumanggors"
+PEMILIK = "Pacman-be"
 GH_VERSI, GH_SIDIK = "2.108.0", "fbf16c540c4c167fd0b55da15e52cd62ee47a36bdb54e3092583699eff301ef7"
 sys.stdout.reconfigure(encoding="utf8", errors="replace", line_buffering=True)
 
